@@ -1,6 +1,6 @@
 // Sprout offline support. Keeps a copy of the app so it opens without internet.
 // Your financial data is never stored here; it stays in the browser's local storage.
-const CACHE = "sprout-v1.0";
+const CACHE = "sprout-v1.1";
 const scope = self.registration.scope;
 const SHELL = new URL("./", scope).href;
 
