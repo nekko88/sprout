@@ -1,5 +1,5 @@
 Sprout is a personal finance app that runs entirely in your browser.
-Try it: https://<your-username>.github.io/sprout/
+Try it: https://nekko88.github.io/sprout/
 
 Track income streams, transactions, accounts and budgets
 Manage credit cards and spot recurring subscriptions
